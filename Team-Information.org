@@ -1,0 +1,6 @@
+|S.NO.|STUDENT NAME|USN|ROLL NO|
+|-----|------------|---|-------|
+|1|Vinayak Patil|01fe21bec169|1552|
+|2|Yaseer Mulla|01fe21bec178|1561|
+|3|Vijeta V Shettar|01fe21bec156|1541|
+|4|Subhangee|01fe21bcs252|1502|
